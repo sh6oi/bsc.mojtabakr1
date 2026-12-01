@@ -1,4 +1,4 @@
-export type LinkIconKey = 'game' | 'articles' | 'youtube' | 'telegram';
+export type LinkIconKey = 'game' | 'positions' | 'articles' | 'youtube' | 'telegram';
 
 export interface HubLinkItem {
   id: string;
@@ -14,7 +14,7 @@ export interface HubLinkItem {
 export const PROFILE_INFO = {
   name: 'التدريس مجتبى كريم',
   tagline: 'جميع الروابط تجدها هنا',
-  portraitSrc: '/assets/aistudio/IMG_1344_3dbbc388.PNG',
+  portraitSrc: `${import.meta.env.BASE_URL}assets/aistudio/IMG_1344_3dbbc388.PNG`,
   portraitAlt: 'صورة التدريس مجتبى كريم',
 } as const;
 
@@ -30,8 +30,17 @@ export const HUB_LINKS: HubLinkItem[] = [
     featured: true,
   },
   {
-    id: 'research-articles',
+    id: 'xray-positions',
     orderLabel: '02',
+    title: 'موقع وضعيات التصوير الشعاعي',
+    subtitle: 'دليل شامل وتفاعلي لوضعيات التصوير الشعاعي السريري',
+    url: 'https://sh6oi.github.io/position-xray-oneray/',
+    domainLabel: 'sh6oi.github.io/position-xray-oneray',
+    icon: 'positions',
+  },
+  {
+    id: 'research-articles',
+    orderLabel: '03',
     title: 'موقع المقالات البحثية',
     subtitle: 'مقالات علمية ومصادر بحثية متخصصة ومبسطة',
     url: 'https://sh6oi.github.io/mqaltest/',
@@ -40,7 +49,7 @@ export const HUB_LINKS: HubLinkItem[] = [
   },
   {
     id: 'youtube-channel',
-    orderLabel: '03',
+    orderLabel: '04',
     title: 'قناتي على اليوتيوب',
     subtitle: 'شروحات مرئية ومحاضرات تعليمية في تقنيات الأشعة',
     url: 'https://youtube.com/@mojtabakr_sc?si=KT09839Pu18wmNSU',
@@ -49,7 +58,7 @@ export const HUB_LINKS: HubLinkItem[] = [
   },
   {
     id: 'telegram-channel',
-    orderLabel: '04',
+    orderLabel: '05',
     title: 'قناتي على التليجرام',
     subtitle: 'أكاديمية OneRay للملخصات والملفات والتحديثات',
     url: 'https://t.me/oneray_academy',

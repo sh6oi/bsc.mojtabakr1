@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { ArrowUpLeft, BookOpenText, Check, Copy, Gamepad2 } from 'lucide-react';
+import { ArrowUpLeft, BookOpenText, Check, Copy, Gamepad2, Scan } from 'lucide-react';
 import { HubLinkItem, LinkIconKey } from '../data/links';
 
 interface LinkCardProps {
@@ -13,6 +13,8 @@ function LinkBrandIcon({ icon, className }: { icon: LinkIconKey; className?: str
   switch (icon) {
     case 'game':
       return <Gamepad2 className={className} strokeWidth={2.1} aria-hidden="true" />;
+    case 'positions':
+      return <Scan className={className} strokeWidth={2.1} aria-hidden="true" />;
     case 'articles':
       return <BookOpenText className={className} strokeWidth={2.1} aria-hidden="true" />;
     case 'youtube':
