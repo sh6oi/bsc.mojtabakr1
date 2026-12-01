@@ -6,12 +6,12 @@
     <title>التدريس مجتبى كريم — جميع الروابط</title>
     <meta
       name="description"
-      content="الصفحة الرسمية لجميع روابط التدريس مجتبى كريم: تحميل لعبة تقني الأشعة، موقع المقالات البحثية، قناة اليوتيوب، وقناة التليجرام."
+      content="الصفحة الرسمية لجميع روابط التدريس مجتبى كريم: تحميل لعبة تقني الأشعة، موقع وضعيات التصوير الشعاعي، موقع المقالات البحثية، قناة اليوتيوب، وقناة التليجرام."
     />
     <meta property="og:title" content="التدريس مجتبى كريم — جميع الروابط" />
     <meta
       property="og:description"
-      content="الصفحة الرسمية لجميع روابط التدريس مجتبى كريم: تحميل لعبة تقني الأشعة، موقع المقالات البحثية، قناة اليوتيوب، وقناة التليجرام."
+      content="الصفحة الرسمية لجميع روابط التدريس مجتبى كريم: تحميل لعبة تقني الأشعة، موقع وضعيات التصوير الشعاعي، موقع المقالات البحثية، قناة اليوتيوب، وقناة التليجرام."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -22,10 +22,1001 @@
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
+    <style>
+      /* Standalone styles scoped strictly to #gh-static-app so direct static hosting (e.g. GitHub Pages main branch) works without a build step, while Vite/React removes #gh-static-app on mount */
+      #gh-static-app,
+      #gh-static-app * {
+        box-sizing: border-box;
+      }
+      #gh-static-app {
+        --bg: #FAFAFA;
+        --surface: #FFFFFF;
+        --surface-hover: #FFFFFF;
+        --ink: #0B0B0D;
+        --ink-muted: rgba(11, 11, 13, 0.62);
+        --ink-faint: rgba(11, 11, 13, 0.42);
+        --border: rgba(11, 11, 13, 0.12);
+        --border-subtle: rgba(11, 11, 13, 0.08);
+        --icon-bg: #F4F4F5;
+        --icon-fg: #0B0B0D;
+        --yellow: #FFD800;
+        --grid: rgba(11, 11, 13, 0.04);
+        --header-bg: rgba(250, 250, 250, 0.88);
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: "Tajawal", "Cairo", system-ui, -apple-system, sans-serif;
+        background-image:
+          linear-gradient(to right, var(--grid) 1px, transparent 1px),
+          linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+        background-size: 36px 36px;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+      html.dark #gh-static-app {
+        --bg: #0A0A0C;
+        --surface: #141417;
+        --surface-hover: #1A1A1F;
+        --ink: #FFFFFF;
+        --ink-muted: rgba(255, 255, 255, 0.64);
+        --ink-faint: rgba(255, 255, 255, 0.42);
+        --border: rgba(255, 255, 255, 0.12);
+        --border-subtle: rgba(255, 255, 255, 0.09);
+        --icon-bg: rgba(255, 255, 255, 0.08);
+        --icon-fg: #FFD800;
+        --grid: rgba(255, 216, 0, 0.045);
+        --header-bg: rgba(10, 10, 12, 0.88);
+      }
+      #gh-static-app .gh-bar {
+        height: 6px;
+        width: 100%;
+        background: var(--yellow);
+      }
+      #gh-static-app .gh-header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        height: 56px;
+        border-bottom: 1px solid var(--border-subtle);
+        background: var(--header-bg);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      #gh-static-app .gh-header-inner {
+        max-width: 1024px;
+        height: 100%;
+        margin: 0 auto;
+        padding: 0 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      #gh-static-app .gh-brand {
+        font-family: "Cairo", system-ui, sans-serif;
+        font-size: 14px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+      #gh-static-app .gh-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      #gh-static-app .gh-icon-btn {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--ink);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: border-color 0.15s ease, transform 0.15s ease;
+      }
+      html.dark #gh-static-app .gh-icon-btn {
+        color: var(--yellow);
+      }
+      #gh-static-app .gh-icon-btn:hover {
+        border-color: var(--ink);
+      }
+      html.dark #gh-static-app .gh-icon-btn:hover {
+        border-color: var(--yellow);
+      }
+      #gh-static-app .gh-share-btn {
+        min-height: 44px;
+        padding: 0 14px;
+        border-radius: 12px;
+        border: none;
+        background: #0B0B0D;
+        color: #FFFFFF;
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: opacity 0.15s ease, transform 0.15s ease;
+      }
+      html.dark #gh-static-app .gh-share-btn {
+        background: var(--yellow);
+        color: #0B0B0D;
+      }
+      #gh-static-app .gh-share-btn:active,
+      #gh-static-app .gh-icon-btn:active {
+        transform: scale(0.95);
+      }
+      #gh-static-app .gh-main {
+        width: 100%;
+        max-width: 460px;
+        margin: 0 auto;
+        padding: 24px 16px 40px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      #gh-static-app .gh-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: center;
+      }
+      #gh-static-app .gh-portrait-col {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      #gh-static-app .gh-portrait-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 340px;
+      }
+      #gh-static-app .gh-portrait-outline {
+        position: absolute;
+        inset: -6px;
+        border-radius: 30px;
+        border: 1px solid rgba(11, 11, 13, 0.1);
+        pointer-events: none;
+      }
+      html.dark #gh-static-app .gh-portrait-outline {
+        border-color: rgba(255, 216, 0, 0.22);
+      }
+      #gh-static-app .gh-portrait-frame {
+        position: relative;
+        overflow: hidden;
+        border-radius: 24px;
+        background: var(--yellow);
+        border: 2px solid #0B0B0D;
+        box-shadow: 0 18px 40px -20px rgba(11, 11, 13, 0.35);
+        aspect-ratio: 4 / 3.8;
+      }
+      html.dark #gh-static-app .gh-portrait-frame {
+        border-color: var(--yellow);
+        box-shadow: 0 20px 48px -20px rgba(255, 216, 0, 0.22);
+      }
+      #gh-static-app .gh-portrait-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 42%;
+        display: block;
+      }
+      #gh-static-app .gh-portrait-scrim {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 64px;
+        background: linear-gradient(to top, rgba(11, 11, 13, 0.22), transparent);
+        pointer-events: none;
+      }
+      #gh-static-app .gh-identity-mobile {
+        margin-top: 20px;
+        text-align: center;
+      }
+      #gh-static-app .gh-identity-desktop {
+        display: none;
+        margin-bottom: 28px;
+        text-align: right;
+      }
+      #gh-static-app .gh-title {
+        margin: 0;
+        font-family: "Cairo", system-ui, sans-serif;
+        font-size: 30px;
+        font-weight: 900;
+        line-height: 1.25;
+        text-wrap: balance;
+      }
+      #gh-static-app .gh-tagline-row {
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+      #gh-static-app .gh-tagline-rule {
+        display: inline-block;
+        height: 3px;
+        width: 24px;
+        border-radius: 999px;
+        background: var(--yellow);
+      }
+      #gh-static-app .gh-tagline {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--ink-muted);
+      }
+      #gh-static-app .gh-links {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      #gh-static-app .gh-card-wrap {
+        position: relative;
+        display: flex;
+        align-items: stretch;
+      }
+      #gh-static-app .gh-card {
+        width: 100%;
+        min-height: 78px;
+        padding: 16px 16px 16px 64px;
+        border-radius: 16px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--ink);
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        box-shadow: 0 4px 14px -8px rgba(11, 11, 13, 0.12);
+        transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+      }
+      #gh-static-app .gh-card:hover {
+        transform: translateY(-2px);
+        border-color: var(--ink);
+        box-shadow: 0 12px 24px -12px rgba(11, 11, 13, 0.2);
+      }
+      html.dark #gh-static-app .gh-card:hover {
+        border-color: var(--yellow);
+        background: var(--surface-hover);
+      }
+      #gh-static-app .gh-card:active {
+        transform: scale(0.985);
+      }
+      #gh-static-app .gh-card.is-featured {
+        background: #0B0B0D;
+        color: #FFFFFF;
+        border-color: #0B0B0D;
+        box-shadow: 0 14px 30px -14px rgba(11, 11, 13, 0.55);
+      }
+      #gh-static-app .gh-card.is-featured:hover {
+        background: #141418;
+      }
+      html.dark #gh-static-app .gh-card.is-featured {
+        background: var(--yellow);
+        color: #0B0B0D;
+        border-color: var(--yellow);
+        box-shadow: 0 14px 32px -14px rgba(255, 216, 0, 0.35);
+      }
+      html.dark #gh-static-app .gh-card.is-featured:hover {
+        background: #FFE133;
+      }
+      #gh-static-app .gh-card-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: var(--icon-bg);
+        color: var(--icon-fg);
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+      #gh-static-app .gh-card:hover .gh-card-icon {
+        background: var(--yellow);
+        color: #0B0B0D;
+      }
+      #gh-static-app .gh-card.is-featured .gh-card-icon {
+        background: var(--yellow);
+        color: #0B0B0D;
+      }
+      html.dark #gh-static-app .gh-card.is-featured .gh-card-icon {
+        background: #0B0B0D;
+        color: var(--yellow);
+      }
+      #gh-static-app .gh-card-body {
+        min-width: 0;
+        flex: 1;
+        text-align: right;
+      }
+      #gh-static-app .gh-card-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      #gh-static-app .gh-order {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        color: var(--ink-faint);
+      }
+      #gh-static-app .gh-card.is-featured .gh-order {
+        color: var(--yellow);
+      }
+      html.dark #gh-static-app .gh-card.is-featured .gh-order {
+        color: rgba(11, 11, 13, 0.7);
+      }
+      #gh-static-app .gh-card-title {
+        margin: 0;
+        font-family: "Cairo", system-ui, sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 1.35;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #gh-static-app .gh-card-sub {
+        margin: 2px 0 0;
+        font-size: 13px;
+        line-height: 1.5;
+        color: var(--ink-muted);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #gh-static-app .gh-card.is-featured .gh-card-sub {
+        color: rgba(255, 255, 255, 0.78);
+      }
+      html.dark #gh-static-app .gh-card.is-featured .gh-card-sub {
+        color: rgba(11, 11, 13, 0.8);
+      }
+      #gh-static-app .gh-arrow {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--ink-faint);
+        transition: transform 0.2s ease, color 0.2s ease;
+      }
+      #gh-static-app .gh-card:hover .gh-arrow {
+        transform: translate(-2px, -2px);
+        color: var(--ink);
+      }
+      html.dark #gh-static-app .gh-card:hover .gh-arrow {
+        color: var(--yellow);
+      }
+      #gh-static-app .gh-card.is-featured .gh-arrow {
+        color: var(--yellow);
+      }
+      html.dark #gh-static-app .gh-card.is-featured .gh-arrow {
+        color: #0B0B0D;
+      }
+      #gh-static-app .gh-copy-btn {
+        position: absolute;
+        left: 8px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 5;
+        width: 44px;
+        height: 44px;
+        border: none;
+        border-radius: 12px;
+        background: transparent;
+        color: var(--ink-faint);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background-color 0.15s ease, color 0.15s ease;
+      }
+      #gh-static-app .gh-copy-btn:hover {
+        background: rgba(11, 11, 13, 0.06);
+        color: var(--ink);
+      }
+      html.dark #gh-static-app .gh-copy-btn:hover {
+        background: rgba(255, 255, 255, 0.1);
+        color: var(--yellow);
+      }
+      #gh-static-app .gh-copy-btn.is-featured {
+        color: rgba(255, 255, 255, 0.65);
+      }
+      #gh-static-app .gh-copy-btn.is-featured:hover {
+        background: rgba(255, 255, 255, 0.12);
+        color: var(--yellow);
+      }
+      html.dark #gh-static-app .gh-copy-btn.is-featured {
+        color: rgba(11, 11, 13, 0.7);
+      }
+      html.dark #gh-static-app .gh-copy-btn.is-featured:hover {
+        background: rgba(11, 11, 13, 0.12);
+        color: #0B0B0D;
+      }
+      #gh-static-app .gh-footer {
+        margin-top: 32px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-subtle);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 12px;
+        color: var(--ink-muted);
+      }
+      #gh-static-app .gh-footer-btn {
+        border: none;
+        background: transparent;
+        color: var(--ink);
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 700;
+        min-height: 36px;
+        cursor: pointer;
+        padding: 0;
+      }
+      html.dark #gh-static-app .gh-footer-btn {
+        color: var(--yellow);
+      }
+      #gh-static-app .gh-footer-btn:hover {
+        text-decoration: underline;
+      }
+      #gh-static-app .gh-modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(11, 11, 13, 0.6);
+        backdrop-filter: blur(4px);
+        display: none;
+        align-items: flex-end;
+        justify-content: center;
+      }
+      #gh-static-app .gh-modal-backdrop.is-open {
+        display: flex;
+      }
+      #gh-static-app .gh-modal {
+        width: 100%;
+        max-width: 448px;
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 24px 24px 0 0;
+        border-top: 1px solid var(--border);
+        overflow: hidden;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      }
+      #gh-static-app .gh-modal-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 20px 12px;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+      #gh-static-app .gh-modal-body {
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      #gh-static-app .gh-modal-primary {
+        width: 100%;
+        min-height: 48px;
+        border-radius: 12px;
+        border: none;
+        background: var(--yellow);
+        color: #0B0B0D;
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      #gh-static-app .gh-toast {
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%) translateY(16px);
+        opacity: 0;
+        pointer-events: none;
+        z-index: 60;
+        background: #0B0B0D;
+        color: #FFFFFF;
+        border: 1px solid rgba(255, 216, 0, 0.35);
+        border-radius: 12px;
+        padding: 10px 16px;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+      html.dark #gh-static-app .gh-toast {
+        background: var(--yellow);
+        color: #0B0B0D;
+      }
+      #gh-static-app .gh-toast.is-visible {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+      @media (min-width: 640px) {
+        #gh-static-app .gh-modal-backdrop {
+          align-items: center;
+          padding: 16px;
+        }
+        #gh-static-app .gh-modal {
+          border-radius: 24px;
+          border: 1px solid var(--border);
+        }
+      }
+      @media (min-width: 1024px) {
+        #gh-static-app .gh-main {
+          max-width: 1024px;
+          padding: 48px 24px;
+        }
+        #gh-static-app .gh-grid {
+          grid-template-columns: 5fr 7fr;
+          gap: 48px;
+        }
+        #gh-static-app .gh-portrait-wrap {
+          max-width: none;
+        }
+        #gh-static-app .gh-portrait-frame {
+          aspect-ratio: 3 / 4;
+        }
+        #gh-static-app .gh-portrait-img {
+          object-position: 50% 60%;
+        }
+        #gh-static-app .gh-identity-mobile {
+          display: none;
+        }
+        #gh-static-app .gh-identity-desktop {
+          display: block;
+        }
+        #gh-static-app .gh-identity-desktop .gh-title {
+          font-size: 40px;
+        }
+        #gh-static-app .gh-identity-desktop .gh-tagline-row {
+          justify-content: flex-start;
+        }
+        #gh-static-app .gh-identity-desktop .gh-tagline-rule {
+          width: 40px;
+          height: 4px;
+        }
+        #gh-static-app .gh-identity-desktop .gh-tagline {
+          font-size: 18px;
+        }
+      }
+    </style>
   </head>
   <body class="bg-[#FAFAFA] text-[#0B0B0D] dark:bg-[#0A0A0C] dark:text-white antialiased selection:bg-[#FFD800] selection:text-[#0B0B0D]">
-    <div id="root"></div>
+    <div id="root">
+      <div id="gh-static-app">
+        <div class="gh-bar" aria-hidden="true"></div>
+        <header class="gh-header">
+          <div class="gh-header-inner">
+            <span class="gh-brand">التدريس مجتبى كريم</span>
+            <div class="gh-actions">
+              <button type="button" class="gh-icon-btn" data-gh-theme aria-label="تبديل المظهر">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+              </button>
+              <button type="button" class="gh-share-btn" data-gh-open-share>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                <span>مشاركة</span>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="gh-main">
+          <div class="gh-grid">
+            <section class="gh-portrait-col">
+              <div class="gh-portrait-wrap">
+                <div class="gh-portrait-outline" aria-hidden="true"></div>
+                <div class="gh-portrait-frame">
+                  <img
+                    class="gh-portrait-img"
+                    data-gh-portrait
+                    alt="صورة التدريس مجتبى كريم"
+                    referrerpolicy="no-referrer"
+                    loading="eager"
+                  />
+                  <div class="gh-portrait-scrim" aria-hidden="true"></div>
+                </div>
+              </div>
+
+              <div class="gh-identity-mobile">
+                <h1 class="gh-title">التدريس مجتبى كريم</h1>
+                <div class="gh-tagline-row">
+                  <span class="gh-tagline-rule" aria-hidden="true"></span>
+                  <p class="gh-tagline">جميع الروابط تجدها هنا</p>
+                  <span class="gh-tagline-rule" aria-hidden="true"></span>
+                </div>
+              </div>
+            </section>
+
+            <section>
+              <div class="gh-identity-desktop">
+                <h1 class="gh-title">التدريس مجتبى كريم</h1>
+                <div class="gh-tagline-row">
+                  <span class="gh-tagline-rule" aria-hidden="true"></span>
+                  <p class="gh-tagline">جميع الروابط تجدها هنا</p>
+                </div>
+              </div>
+
+              <nav class="gh-links" aria-label="الروابط الرئيسية">
+                <div class="gh-card-wrap">
+                  <a
+                    class="gh-card is-featured"
+                    href="https://sh6oi.github.io/DOWNLOAD-X-RAY-CLINIC-SIMULATOR/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleAV7DdZleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTQAOoxCPhxnJDUifSD6SfyRqA9lQXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpwyn3g1c01K8ph9xwO_AO57xRkKHHG_ZCcPpwo9pCaJXx2hNIlqWT5tX6wC7_aem_ko-zS10QeHWyTHATTht1GA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div class="gh-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="6" y1="11" x2="10" y2="11"></line>
+                        <line x1="8" y1="9" x2="8" y2="13"></line>
+                        <line x1="15" y1="12" x2="15.01" y2="12"></line>
+                        <line x1="18" y1="10" x2="18.01" y2="10"></line>
+                        <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path>
+                      </svg>
+                    </div>
+                    <div class="gh-card-body">
+                      <div class="gh-card-head">
+                        <span class="gh-order">01</span>
+                        <h2 class="gh-card-title">تحميل لعبة تقني الأشعة</h2>
+                      </div>
+                      <p class="gh-card-sub">تجربة محاكاة تعليمية تفاعلية لعيادة الأشعة السينية</p>
+                    </div>
+                    <div class="gh-arrow" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 17 7 7"></path>
+                        <path d="M7 17V7h10"></path>
+                      </svg>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="gh-copy-btn is-featured"
+                    data-gh-copy="https://sh6oi.github.io/DOWNLOAD-X-RAY-CLINIC-SIMULATOR/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleAV7DdZleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTQAOoxCPhxnJDUifSD6SfyRqA9lQXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpwyn3g1c01K8ph9xwO_AO57xRkKHHG_ZCcPpwo9pCaJXx2hNIlqWT5tX6wC7_aem_ko-zS10QeHWyTHATTht1GA"
+                    data-gh-label="تحميل لعبة تقني الأشعة"
+                    aria-label="نسخ رابط تحميل لعبة تقني الأشعة"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="gh-card-wrap">
+                  <a
+                    class="gh-card"
+                    href="https://sh6oi.github.io/position-xray-oneray/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div class="gh-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+                        <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+                        <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+                        <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+                      </svg>
+                    </div>
+                    <div class="gh-card-body">
+                      <div class="gh-card-head">
+                        <span class="gh-order">02</span>
+                        <h2 class="gh-card-title">موقع وضعيات التصوير الشعاعي</h2>
+                      </div>
+                      <p class="gh-card-sub">دليل شامل وتفاعلي لوضعيات التصوير الشعاعي السريري</p>
+                    </div>
+                    <div class="gh-arrow" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 17 7 7"></path>
+                        <path d="M7 17V7h10"></path>
+                      </svg>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="gh-copy-btn"
+                    data-gh-copy="https://sh6oi.github.io/position-xray-oneray/"
+                    data-gh-label="موقع وضعيات التصوير الشعاعي"
+                    aria-label="نسخ رابط موقع وضعيات التصوير الشعاعي"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="gh-card-wrap">
+                  <a
+                    class="gh-card"
+                    href="https://sh6oi.github.io/mqaltest/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div class="gh-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 7v14"></path>
+                        <path d="M16 12h2"></path>
+                        <path d="M16 8h2"></path>
+                        <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path>
+                        <path d="M6 12h2"></path>
+                        <path d="M6 8h2"></path>
+                      </svg>
+                    </div>
+                    <div class="gh-card-body">
+                      <div class="gh-card-head">
+                        <span class="gh-order">03</span>
+                        <h2 class="gh-card-title">موقع المقالات البحثية</h2>
+                      </div>
+                      <p class="gh-card-sub">مقالات علمية ومصادر بحثية متخصصة ومبسطة</p>
+                    </div>
+                    <div class="gh-arrow" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 17 7 7"></path>
+                        <path d="M7 17V7h10"></path>
+                      </svg>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="gh-copy-btn"
+                    data-gh-copy="https://sh6oi.github.io/mqaltest/"
+                    data-gh-label="موقع المقالات البحثية"
+                    aria-label="نسخ رابط موقع المقالات البحثية"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="gh-card-wrap">
+                  <a
+                    class="gh-card"
+                    href="https://youtube.com/@mojtabakr_sc?si=KT09839Pu18wmNSU"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div class="gh-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.54 12 3.54 12 3.54s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"></path>
+                      </svg>
+                    </div>
+                    <div class="gh-card-body">
+                      <div class="gh-card-head">
+                        <span class="gh-order">04</span>
+                        <h2 class="gh-card-title">قناتي على اليوتيوب</h2>
+                      </div>
+                      <p class="gh-card-sub">شروحات مرئية ومحاضرات تعليمية في تقنيات الأشعة</p>
+                    </div>
+                    <div class="gh-arrow" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 17 7 7"></path>
+                        <path d="M7 17V7h10"></path>
+                      </svg>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="gh-copy-btn"
+                    data-gh-copy="https://youtube.com/@mojtabakr_sc?si=KT09839Pu18wmNSU"
+                    data-gh-label="قناتي على اليوتيوب"
+                    aria-label="نسخ رابط قناتي على اليوتيوب"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="gh-card-wrap">
+                  <a
+                    class="gh-card"
+                    href="https://t.me/oneray_academy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div class="gh-card-icon">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M21.93 4.37c.27-1.15-.44-1.6-1.18-1.32L2.88 9.95c-1.22.49-1.2 1.18-.22 1.48l4.57 1.43 10.62-6.7c.5-.31.96-.14.58.2l-8.6 7.77-.33 4.74c.48 0 .7-.22.97-.48l2.33-2.26 4.84 3.57c.89.49 1.53.24 1.75-.82l2.54-13.51Z"></path>
+                      </svg>
+                    </div>
+                    <div class="gh-card-body">
+                      <div class="gh-card-head">
+                        <span class="gh-order">05</span>
+                        <h2 class="gh-card-title">قناتي على التليجرام</h2>
+                      </div>
+                      <p class="gh-card-sub">أكاديمية OneRay للملخصات والملفات والتحديثات</p>
+                    </div>
+                    <div class="gh-arrow" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 17 7 7"></path>
+                        <path d="M7 17V7h10"></path>
+                      </svg>
+                    </div>
+                  </a>
+                  <button
+                    type="button"
+                    class="gh-copy-btn"
+                    data-gh-copy="https://t.me/oneray_academy"
+                    data-gh-label="قناتي على التليجرام"
+                    aria-label="نسخ رابط قناتي على التليجرام"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                  </button>
+                </div>
+              </nav>
+
+              <footer class="gh-footer">
+                <span>التدريس مجتبى كريم</span>
+                <button type="button" class="gh-footer-btn" data-gh-copy-page>نسخ رابط هذه الصفحة</button>
+              </footer>
+            </section>
+          </div>
+        </main>
+
+        <div class="gh-modal-backdrop" data-gh-modal role="dialog" aria-modal="true" aria-label="مشاركة الروابط">
+          <div class="gh-modal">
+            <div class="gh-modal-head">
+              <div>
+                <div style="font-family:'Cairo',sans-serif;font-size:18px;font-weight:700;">مشاركة الروابط</div>
+                <div style="font-size:12px;opacity:0.6;">التدريس مجتبى كريم</div>
+              </div>
+              <button type="button" class="gh-icon-btn" data-gh-close-share aria-label="إغلاق">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+            <div class="gh-modal-body">
+              <button type="button" class="gh-modal-primary" data-gh-copy-page>نسخ رابط الصفحة</button>
+              <button type="button" class="gh-share-btn" style="width:100%;justify-content:center;min-height:48px;font-size:14px;" data-gh-native-share>مشاركة عبر التطبيقات</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gh-toast" data-gh-toast role="status" aria-live="polite"></div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var root = document.getElementById('gh-static-app');
+        if (!root) return;
+
+        var img = root.querySelector('[data-gh-portrait]');
+        if (img) {
+          var isGitHubPages = window.location.hostname.indexOf('github.io') !== -1;
+          var paths = isGitHubPages
+            ? [
+                './public/assets/aistudio/IMG_1344_3dbbc388.PNG',
+                './assets/aistudio/IMG_1344_3dbbc388.PNG'
+              ]
+            : [
+                './assets/aistudio/IMG_1344_3dbbc388.PNG',
+                './public/assets/aistudio/IMG_1344_3dbbc388.PNG'
+              ];
+          var idx = 0;
+          img.onerror = function () {
+            idx += 1;
+            if (idx < paths.length) {
+              img.src = paths[idx];
+            }
+          };
+          img.src = paths[0];
+        }
+
+        var toastEl = root.querySelector('[data-gh-toast]');
+        var toastTimer = null;
+        function showToast(msg) {
+          if (!toastEl) return;
+          toastEl.textContent = msg;
+          toastEl.classList.add('is-visible');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toastEl.classList.remove('is-visible');
+          }, 2200);
+        }
+
+        function copyText(text, label) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast('تم نسخ ' + label);
+            }).catch(function () {
+              showToast('تعذر النسخ تلقائياً');
+            });
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+              document.execCommand('copy');
+              showToast('تم نسخ ' + label);
+            } catch (e) {
+              showToast('تعذر النسخ تلقائياً');
+            }
+            document.body.removeChild(ta);
+          }
+        }
+
+        var modal = root.querySelector('[data-gh-modal]');
+        var nativeShareBtn = root.querySelector('[data-gh-native-share]');
+        if (nativeShareBtn && typeof navigator.share !== 'function') {
+          nativeShareBtn.style.display = 'none';
+        }
+
+        root.addEventListener('click', function (e) {
+          var target = e.target;
+          if (!target || !target.closest) return;
+
+          if (target.closest('[data-gh-theme]')) {
+            document.documentElement.classList.toggle('dark');
+            return;
+          }
+          if (target.closest('[data-gh-open-share]')) {
+            if (modal) modal.classList.add('is-open');
+            return;
+          }
+          if (target.closest('[data-gh-close-share]') || target === modal) {
+            if (modal) modal.classList.remove('is-open');
+            return;
+          }
+          if (target.closest('[data-gh-copy-page]')) {
+            copyText(window.location.href, 'رابط الصفحة');
+            return;
+          }
+          if (target.closest('[data-gh-native-share]')) {
+            if (typeof navigator.share === 'function') {
+              navigator.share({
+                title: 'التدريس مجتبى كريم',
+                text: 'التدريس مجتبى كريم — جميع الروابط تجدها هنا',
+                url: window.location.href
+              }).catch(function () {});
+            }
+            return;
+          }
+          var copyBtn = target.closest('[data-gh-copy]');
+          if (copyBtn) {
+            e.preventDefault();
+            e.stopPropagation();
+            copyText(
+              copyBtn.getAttribute('data-gh-copy') || '',
+              copyBtn.getAttribute('data-gh-label') || 'الرابط'
+            );
+          }
+        });
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
